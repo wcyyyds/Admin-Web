@@ -11,6 +11,7 @@ const logo = computed(() => preferences.logo.source);
 </script>
 
 <template>
+  <!-- 1 -->
   <AuthPageLayout
     :app-name="appName"
     :logo="logo"
